@@ -54,6 +54,6 @@ check: lint test coverage
 fmt:
     go fmt ./...
 
-# Remove build output and scratch files
+# Remove build output while preserving session-owned scratch
 clean:
-    rm -rf bin .tmp dist
+    rm -rf bin dist
