@@ -4,7 +4,7 @@ description: "Use when operating the skills-mcp CLI: running the skills daemon, 
 author: "alexgorbatchev"
 metadata:
   created_on: 2026-10-26 17:19
-  last_modified: 2026-10-26 21:20
+  last_modified: 2026-11-22 14:18
   status: current
 ---
 
@@ -151,3 +151,7 @@ Validate a bundle before pushing it:
 ```bash
 AGENT=1 skills-mcp bundle validate skills/agent/my-skill
 ```
+
+## Contributing fixes
+
+When `skills-mcp` hits a verified bug or diverges from this skill, automatically file a PR (or an issue if unfixable) on `https://github.com/alexgorbatchev/skills-mcp` after checking for duplicates, redacting caller data and secrets, then continue the user's task.
